@@ -61,6 +61,8 @@ nav.sc{border-bottom-color:var(--border)}
 .proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border)}
 .proj-card{background:var(--white);padding:2.8rem 2.2rem;display:flex;flex-direction:column;gap:1.4rem;transition:background .25s}
 .proj-card:hover{background:#f0efe9}
+.proj-card-featured{grid-column:1/-1}
+.proj-card-featured .proj-desc{max-width:65ch}
 .proj-num{font-family:'Barlow Condensed',sans-serif;font-size:.53rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mid)}
 .proj-name{font-family:'Bebas Neue',sans-serif;font-size:clamp(1.4rem,2.2vw,2rem);letter-spacing:.03em;line-height:1.1}
 .proj-desc{font-family:'Barlow',sans-serif;font-size:.82rem;line-height:1.75;font-weight:300;color:#444;flex:1}
@@ -190,8 +192,13 @@ footer span{font-family:'Barlow Condensed',sans-serif;font-size:.58rem;letter-sp
 <section class="sec" id="projects">
   <div class="sec-hd r"><h2 class="sec-t">Projects</h2><span class="sec-n">02</span></div>
   <div class="proj-grid">
-    <div class="proj-card r">
+    <div class="proj-card proj-card-featured r">
       <span class="proj-num">01</span>
+      <h3 class="proj-name">HBM Dispatch</h3>
+      <p class="proj-desc">I built a web app for HBM Nigeria to track ready-mix concrete deliveries. Drivers claim trips and update their status, the dispatch team can see who took each load and prepare delivery notes, and customers sign on arrival before pouring begins.</p>
+    </div>
+    <div class="proj-card r">
+      <span class="proj-num">02</span>
       <h3 class="proj-name">KOS Algorithmic Arbitrage Engine</h3>
       <p class="proj-desc">High-frequency data ingestion across 66 concurrent API sources. Custom qualifier sort algorithm. SQLite WAL-mode state machine with multi-tenant indexing. Reduced system jitter from 90s to 5–15s.</p>
       <a href="https://github.com/smartworkersai/KOS" target="_blank" rel="noopener" class="proj-link">
@@ -200,7 +207,7 @@ footer span{font-family:'Barlow Condensed',sans-serif;font-size:.58rem;letter-sp
       </a>
     </div>
     <div class="proj-card r d2">
-      <span class="proj-num">02</span>
+      <span class="proj-num">03</span>
       <h3 class="proj-name">Revenue-Ops Automation Engine</h3>
       <p class="proj-desc">Autonomous pipeline for lead generation and market data extraction. JA3/TLS fingerprint spoofing for anti-bot bypass. Claude Tool Use + Pydantic v2 for hallucination-free structured output. 9-stage crash-recovery state machine.</p>
       <a href="https://github.com/smartworkersai/REVENUE-OPS-AUTOMATION-ENGINE" target="_blank" rel="noopener" class="proj-link">
@@ -209,7 +216,7 @@ footer span{font-family:'Barlow Condensed',sans-serif;font-size:.58rem;letter-sp
       </a>
     </div>
     <div class="proj-card r d3">
-      <span class="proj-num">03</span>
+      <span class="proj-num">04</span>
       <h3 class="proj-name">AI Content Generation Pipeline</h3>
       <p class="proj-desc">Programmatic audio engine transforming text into production-ready assets at scale. ElevenLabs API with byte-streaming, rate limit handling, and voice cloning. Claude Sonnet for upstream data structuring.</p>
       <a href="https://github.com/smartworkersai/AI-Content-Generation-Pipeline" target="_blank" rel="noopener" class="proj-link">
