@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Omokolade Sobande — Commercial Strategist & Automation Engineer</title>
-<meta name="description" content="Commercial Strategist and Automation Engineer based in London. Background in growth marketing, campaign execution, and revenue operations. Production Python pipelines, LLM agents, autonomous workflows.">
+<title>Omokolade Sobande | Business Operations &amp; Process Improvement</title>
+<meta name="description" content="Business operations and process improvement in London. See my work on vehicle inspection, dispatch and delivery at HBM Nigeria.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@300;400;500;600&family=Barlow:wght@300;400&display=swap" rel="stylesheet">
@@ -27,14 +27,16 @@ nav.sc{border-bottom-color:var(--border)}
 .hb span{display:block;width:22px;height:1px;background:var(--black);transition:.3s}
 
 /* HERO */
-.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:0 var(--pad);padding-top:5rem}
+.hero{min-height:min(75svh,50rem);display:flex;flex-direction:column;justify-content:center;padding:clamp(7rem,12svh,9rem) var(--pad) clamp(2.5rem,6svh,4.5rem)}
 .ht{font-family:'Barlow Condensed',sans-serif;font-size:.67rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--mid);margin-bottom:1.5rem;opacity:0;animation:up .7s ease .2s forwards}
 .hn{font-family:'Bebas Neue',sans-serif;font-size:clamp(4.5rem,13.5vw,14rem);line-height:.9;letter-spacing:.01em;opacity:0;animation:up .9s ease .35s forwards}
 .hn .l2{padding-left:clamp(.5rem,3vw,4rem)}
-.h-sub{margin-top:2.5rem;font-family:'Barlow Condensed',sans-serif;font-size:.68rem;font-weight:400;letter-spacing:.16em;text-transform:uppercase;color:var(--mid);opacity:0;animation:up .7s ease .6s forwards;line-height:2}
+.hero-name-block{width:fit-content;max-width:100%}
+.h-sub{margin-top:clamp(1.25rem,3vw,2rem);text-align:center;font-family:'Barlow Condensed',sans-serif;font-size:.68rem;font-weight:400;letter-spacing:.16em;text-transform:uppercase;color:var(--mid);opacity:0;animation:up .7s ease .6s forwards;line-height:2}
 
 /* SECTIONS */
 .sec{padding:7rem var(--pad)}
+#about{padding-top:clamp(2.75rem,5vw,4.25rem);scroll-margin-top:4.5rem}
 .sec-hd{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:5rem;border-bottom:1px solid var(--border);padding-bottom:1.2rem}
 .sec-t{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.5rem,6vw,5rem);letter-spacing:.02em;line-height:1}
 .sec-n{font-family:'Barlow Condensed',sans-serif;font-size:.6rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--mid)}
@@ -106,6 +108,7 @@ footer span{font-family:'Barlow Condensed',sans-serif;font-size:.58rem;letter-sp
   .exp-grid{grid-template-columns:1fr;gap:3rem}
 }
 @media(max-width:680px){
+  .hero{min-height:65svh}
   .nm{display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:var(--white);flex-direction:column;justify-content:center;align-items:center;gap:2.5rem;z-index:199}
   .nm.op{display:flex}
   .nm a{font-size:1rem;letter-spacing:.2em;opacity:.7}
@@ -141,12 +144,14 @@ footer span{font-family:'Barlow Condensed',sans-serif;font-size:.58rem;letter-sp
 
 <!-- HERO -->
 <section class="hero">
-  <p class="ht">Commercial Strategist &nbsp;·&nbsp; Automations Engineer &nbsp;·&nbsp; London</p>
-  <h1 class="hn">
-    <span>OMOKOLADE</span><br>
-    <span class="l2">SOBANDE</span>
-  </h1>
-  <p class="h-sub">Growth Marketing &nbsp;&nbsp;·&nbsp;&nbsp; Revenue Operations &nbsp;&nbsp;·&nbsp;&nbsp; LLM Systems</p>
+  <p class="ht">Business Operations &nbsp;·&nbsp; Process Improvement</p>
+  <div class="hero-name-block">
+    <h1 class="hn">
+      <span>OMOKOLADE</span><br>
+      <span class="l2">SOBANDE</span>
+    </h1>
+    <p class="h-sub">AI Automation</p>
+  </div>
 </section>
 
 <!-- ABOUT -->
@@ -154,9 +159,8 @@ footer span{font-family:'Barlow Condensed',sans-serif;font-size:.58rem;letter-sp
   <div class="sec-hd r"><h2 class="sec-t">About</h2><span class="sec-n">01</span></div>
   <div class="ab-body">
     <div class="r">
-      <p class="ab-p">Background in growth marketing, campaign execution, and revenue operations. Equally, I build the technical infrastructure that makes those outcomes scalable, employing production Python pipelines, LLM agents, and autonomous workflows.</p>
-      <p class="ab-p">Member of the Chartered Institute of Marketing and the Chartered Institute for Securities &amp; Investment. HubSpot certified in Revenue Operations, Reporting, and Marketing Hub.</p>
-      <p class="ab-p">Warwick MSc.</p>
+      <p class="ab-p">I care about how businesses actually run and where they could work better. My work sits in business operations and process improvement, using AI and automation to turn messy workflows into practical tools people use.</p>
+      <p class="ab-p">My background combines accounting with experience in commercial and operational roles. I hold a BSc in Accounting from Covenant University and an MSc in Innovation and Entrepreneurship from Warwick. That mix shapes how I think about a business, from its numbers and customers to the processes that keep it running.</p>
     </div>
     <div class="r d2">
       <table class="mt">
@@ -164,8 +168,8 @@ footer span{font-family:'Barlow Condensed',sans-serif;font-size:.58rem;letter-sp
         <tr><td>Undergraduate</td><td>BSc Accounting, Covenant University</td></tr>
         <tr><td>Certification</td><td>Ethical AI, CISI (2025)</td></tr>
         <tr><td>Certification</td><td>HubSpot Revenue Operations, Reporting &amp; Marketing Hub</td></tr>
-        <tr><td>Member</td><td>Chartered Institute of Marketing</td></tr>
-        <tr><td>Member</td><td>Chartered Institute for Securities &amp; Investment</td></tr>
+        <tr><td>CIM membership</td><td>Affiliate Studying Member</td></tr>
+        <tr><td>CISI membership</td><td>Associate Member</td></tr>
         <tr><td>GitHub</td><td>smartworkersai</td></tr>
         <tr><td>Status</td><td>Available for Work</td></tr>
       </table>
@@ -209,7 +213,7 @@ footer span{font-family:'Barlow Condensed',sans-serif;font-size:.58rem;letter-sp
     <div class="proj-card r d2">
       <span class="proj-num">03</span>
       <h3 class="proj-name">Revenue-Ops Automation Engine</h3>
-      <p class="proj-desc">Autonomous pipeline for lead generation and market data extraction. JA3/TLS fingerprint spoofing for anti-bot bypass. Claude Tool Use + Pydantic v2 for hallucination-free structured output. 9-stage crash-recovery state machine.</p>
+      <p class="proj-desc">A workflow that collects company and market information for lead research, organises it into structured records and checks that required fields are present before the next step.</p>
       <a href="https://github.com/smartworkersai/REVENUE-OPS-AUTOMATION-ENGINE" target="_blank" rel="noopener" class="proj-link">
         View on GitHub
         <svg viewBox="0 0 10 10" fill="none"><path d="M1 9L9 1M9 1H3M9 1V7" stroke="currentColor" stroke-width="1.2"/></svg>
@@ -236,7 +240,7 @@ footer span{font-family:'Barlow Condensed',sans-serif;font-size:.58rem;letter-sp
       <div class="exp-tags">
         <span class="exp-tag">HubSpot RevOps</span>
         <span class="exp-tag">Google Analytics GA4</span>
-        <span class="exp-tag">CRM Optimisation</span>
+        <span class="exp-tag">HubSpot Certified</span>
         <span class="exp-tag">B2B Growth Marketing</span>
         <span class="exp-tag">Campaign Execution</span>
         <span class="exp-tag">Fintech Marketing</span>
@@ -253,8 +257,8 @@ footer span{font-family:'Barlow Condensed',sans-serif;font-size:.58rem;letter-sp
         <span class="exp-tag">LLM Orchestration</span>
         <span class="exp-tag">Pydantic v2</span>
         <span class="exp-tag">SQLite</span>
-        <span class="exp-tag">Proxy Rotation</span>
-        <span class="exp-tag">Anti-Bot Bypass</span>
+        <span class="exp-tag">SQL</span>
+        <span class="exp-tag">Excel</span>
         <span class="exp-tag">Web Scraping</span>
       </div>
     </div>
@@ -266,17 +270,17 @@ footer span{font-family:'Barlow Condensed',sans-serif;font-size:.58rem;letter-sp
   <div class="sec-hd r"><h2 class="sec-t">Experience</h2><span class="sec-n">04</span></div>
   <div class="er er-current r">
     <div>
-      <span class="ero">Automation Engineer</span>
-      <span class="eco">Harbinger HQ</span>
-    </div>
-    <span class="eyr">2025 – Present</span>
-  </div>
-  <div class="er r">
-    <div>
-      <span class="ero">Innovation Intern</span>
+      <span class="ero">Innovations Intern</span>
       <span class="eco">HBM Nigeria</span>
     </div>
-    <span class="eyr">2026</span>
+    <span class="eyr">Oct 2026 to present</span>
+  </div>
+  <div class="er er-current r">
+    <div>
+      <span class="ero">Operations and Automation Associate</span>
+      <span class="eco">Harbinger HQ</span>
+    </div>
+    <span class="eyr">Oct 2025 to present</span>
   </div>
   <div class="er r">
     <div>
@@ -330,10 +334,6 @@ footer span{font-family:'Barlow Condensed',sans-serif;font-size:.58rem;letter-sp
     </a>
     <a href="https://github.com/smartworkersai" target="_blank" rel="noopener" class="ca">
       GitHub
-      <svg viewBox="0 0 10 10" fill="none"><path d="M1 9L9 1M9 1H3M9 1V7" stroke="currentColor" stroke-width="1.2"/></svg>
-    </a>
-    <a id="cv" href="https://drive.google.com/file/d/1WzKl_vX3-Ifox1IM_dq82QEx_lbjwld0/view?usp=sharing" target="_blank" rel="noopener" class="ca">
-      Download CV
       <svg viewBox="0 0 10 10" fill="none"><path d="M1 9L9 1M9 1H3M9 1V7" stroke="currentColor" stroke-width="1.2"/></svg>
     </a>
   </div>
